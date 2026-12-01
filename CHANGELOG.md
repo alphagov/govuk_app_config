@@ -1,3 +1,7 @@
+# 10.2.1
+
+* Update dependencies
+
 # 10.2.0
 
 * Add govuk-request-id to HTTP span for OpenTelemetry
