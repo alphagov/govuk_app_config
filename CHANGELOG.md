@@ -1,3 +1,7 @@
+# Unreleased
+
+* Fix Tigrinya translations overwriting Kurdish Sorani, and file sizes without a decimal point in both languages
+
 # 10.2.0
 
 * Add govuk-request-id to HTTP span for OpenTelemetry

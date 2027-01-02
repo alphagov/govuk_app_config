@@ -145,54 +145,6 @@ ku:
       create:
       submit: 
       update: 
-  number:
-    currency:
-      format:
-        delimiter:
-        format:
-        precision:
-        separator:
-        significant: 
-        strip_insignificant_zeros: 
-        unit:
-    human:
-      decimal_units:
-        format:
-        units:
-          billion: 
-          million: 
-          quadrillion: 
-          thousand: 
-          trillion: 
-          unit: 
-      format:
-        delimiter:
-        precision:
-        separator:
-        significant:
-        strip_insignificant_zeros:
-      storage_units:
-        format:
-        units:
-          byte:
-            one:
-            other:
-          eb:
-          gb:
-          kb:
-          mb:
-          pb:
-          tb:
-          zb:
-    percentage:
-      format:
-        delimiter:
-        format:
-        separator:
-    precision:
-      format:
-        delimiter:
-        separator:
   support:
     array:
       last_word_connector: و
