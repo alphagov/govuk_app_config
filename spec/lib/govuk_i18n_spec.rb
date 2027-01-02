@@ -2,6 +2,16 @@ require "spec_helper"
 require "govuk_app_config/govuk_i18n"
 
 RSpec.describe GovukI18n do
+  describe "locale files" do
+    Dir[File.join(__dir__, "../../lib/govuk_app_config/govuk_i18n/*.yml")].each do |path|
+      locale = File.basename(path, ".yml")
+
+      it "only defines the #{locale} locale in #{locale}.yml" do
+        expect(YAML.load_file(path).keys).to eq([locale])
+      end
+    end
+  end
+
   describe ".configure" do
     context "locale files exist" do
       let(:govuk_i18n_locale_path_stubs) { ["/lib/govuk_app_config/govuk_i18n/my_locale.yml", "/lib/govuk_app_config/govuk_i18n/my_other_locale.yml"] }
